@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bitdefendergravityzonehelpguide.readthedocs.io/en/latest/sitemap.xml
